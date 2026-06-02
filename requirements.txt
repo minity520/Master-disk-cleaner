@@ -1,0 +1,3 @@
+# C盘清理工具 - 无外部依赖
+# 所有依赖均为 Python 3.x 标准库
+# tkinter, os, shutil, threading, glob, ctypes, pathlib
